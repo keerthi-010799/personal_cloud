@@ -1,0 +1,32 @@
+# Dependencies
+**/node_modules/
+
+# Environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build output
+**/dist/
+**/build/
+
+# Runtime data
+backend/mycloud.db
+backend/mycloud.db-shm
+backend/mycloud.db-wal
+storage/
+tus-temp/
+logs/
+backend/logs/
+**/.tus-temp/
+
+# Logs and temporary files
+**/*.log
+*.pid
+
+# Local tools
+.playwright-mcp/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
